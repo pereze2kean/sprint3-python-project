@@ -1,2 +1,3 @@
-# sprint3-python-project
-Sprint 3 Python Foundations - Video Game Sales Analysis
+readme_text = """Video game sales Analysis.
+This project analyzes Video game sales using Python skills"""
+print(readme_text)
