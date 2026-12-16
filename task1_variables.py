@@ -43,3 +43,4 @@ print("Average global sales:",avg_global_sales)
 top_game = video_game_sales[0]
 top_game_sales = top_game[GLOBAL_SALES]
 top_game_share = top_game_sales / total_sales * 100
+print(top_game_share)
