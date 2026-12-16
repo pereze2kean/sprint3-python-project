@@ -43,6 +43,7 @@ def filter_by_genre(data, genre='Platform'):
             filtered_games.append(game)
     return filtered_games
 print(filter_by_genre(video_game_sales, 'Sports'))
+print(filter_by_genre(video_game_sales))
 
 def get_summary(game):
     return f"{game[NAME]} ({game[YEAR]}) - {game[GENRE]} - ${calculate_total_sales(game)}M"
